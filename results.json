@@ -1,0 +1,684 @@
+{
+ "hospital A, patients it did not learn from": {
+  "gradient boosting": {
+   "patients": 5003,
+   "septic": 362,
+   "caught": 143,
+   "share": 0.39502762430939226,
+   "hours_early": 15.0,
+   "false_a_nurse_a_day": 1.9651168759175042,
+   "alarms": 2291,
+   "right": 0.12963771278917502
+  },
+  "logistic regression": {
+   "patients": 5003,
+   "septic": 362,
+   "caught": 115,
+   "share": 0.31767955801104975,
+   "hours_early": 16.0,
+   "false_a_nurse_a_day": 1.9582182710371518,
+   "alarms": 2218,
+   "right": 0.10414788097385032
+  },
+  "NEWS2, as much as the data allows": {
+   "patients": 5003,
+   "septic": 362,
+   "caught": 66,
+   "share": 0.18232044198895028,
+   "hours_early": 12.0,
+   "false_a_nurse_a_day": 1.1845890094547844,
+   "alarms": 1302,
+   "right": 0.07680491551459294
+  }
+ },
+ "hospital B, never seen before": {
+  "gradient boosting": {
+   "patients": 19712,
+   "septic": 854,
+   "caught": 297,
+   "share": 0.3477751756440281,
+   "hours_early": 13.0,
+   "false_a_nurse_a_day": 1.2629340555580535,
+   "alarms": 5514,
+   "right": 0.09793253536452666
+  },
+  "logistic regression": {
+   "patients": 19712,
+   "septic": 854,
+   "caught": 256,
+   "share": 0.2997658079625293,
+   "hours_early": 14.5,
+   "false_a_nurse_a_day": 1.5016067560455024,
+   "alarms": 6408,
+   "right": 0.07709113607990012
+  },
+  "NEWS2, as much as the data allows": {
+   "patients": 19712,
+   "septic": 854,
+   "caught": 184,
+   "share": 0.2154566744730679,
+   "hours_early": 13.0,
+   "false_a_nurse_a_day": 0.9526595449243701,
+   "alarms": 4045,
+   "right": 0.07243510506798517
+  }
+ },
+ "thresholds": {
+  "gradient boosting": 0.0663288736179385,
+  "logistic regression": 0.05192910728803397,
+  "NEWS2, as much as the data allows": 8.0
+ },
+ "ranking at hospital B": {
+  "gradient boosting": {
+   "auc": 0.7088757239569154,
+   "average precision": 0.03844620902335806
+  },
+  "logistic regression": {
+   "auc": 0.6207863214155493,
+   "average precision": 0.028346612315358018
+  },
+  "NEWS2, as much as the data allows": {
+   "auc": 0.6432976653345087,
+   "average precision": 0.024290372484853426
+  }
+ },
+ "hours that are soon, hospital B": 0.013425339402418994,
+ "hospital B, after setting its own threshold": {
+  "gradient boosting": {
+   "patients": 9856,
+   "septic": 442,
+   "caught": 183,
+   "share": 0.41402714932126694,
+   "hours_early": 14.0,
+   "false_a_nurse_a_day": 2.049977398352062,
+   "alarms": 4397,
+   "right": 0.08141914942005914
+  },
+  "logistic regression": {
+   "patients": 9856,
+   "septic": 442,
+   "caught": 151,
+   "share": 0.3416289592760181,
+   "hours_early": 15.0,
+   "false_a_nurse_a_day": 2.199195857157585,
+   "alarms": 4632,
+   "right": 0.06455094991364421
+  },
+  "NEWS2, as much as the data allows": {
+   "patients": 9856,
+   "septic": 442,
+   "caught": 99,
+   "share": 0.2239819004524887,
+   "hours_early": 13.0,
+   "false_a_nurse_a_day": 0.9673822533446473,
+   "alarms": 2071,
+   "right": 0.07967165620473202
+  }
+ },
+ "curve": {
+  "gradient boosting": [
+   {
+    "false_a_nurse_a_day": 9.422493526690666,
+    "share": 0.8021077283372365,
+    "hours_early": 19.0,
+    "right": 0.04763126828517169
+   },
+   {
+    "false_a_nurse_a_day": 9.21327405307188,
+    "share": 0.8009367681498829,
+    "hours_early": 19.0,
+    "right": 0.0482859915545414
+   },
+   {
+    "false_a_nurse_a_day": 9.00329285806856,
+    "share": 0.7950819672131147,
+    "hours_early": 19.0,
+    "right": 0.04861688712403746
+   },
+   {
+    "false_a_nurse_a_day": 8.798389805628805,
+    "share": 0.7845433255269321,
+    "hours_early": 19.0,
+    "right": 0.04914524051258129
+   },
+   {
+    "false_a_nurse_a_day": 8.588662517753663,
+    "share": 0.7786885245901639,
+    "hours_early": 19.0,
+    "right": 0.04961789166104743
+   },
+   {
+    "false_a_nurse_a_day": 8.380204765519412,
+    "share": 0.7740046838407494,
+    "hours_early": 19.0,
+    "right": 0.05002446535992862
+   },
+   {
+    "false_a_nurse_a_day": 8.177079062976903,
+    "share": 0.7646370023419203,
+    "hours_early": 19.0,
+    "right": 0.05030815959423196
+   },
+   {
+    "false_a_nurse_a_day": 7.963035353922733,
+    "share": 0.7611241217798594,
+    "hours_early": 19.0,
+    "right": 0.050815653279259104
+   },
+   {
+    "false_a_nurse_a_day": 7.748991644868564,
+    "share": 0.7540983606557377,
+    "hours_early": 19.0,
+    "right": 0.05146853146853147
+   },
+   {
+    "false_a_nurse_a_day": 7.52733072196905,
+    "share": 0.747072599531616,
+    "hours_early": 19.0,
+    "right": 0.05220755139230794
+   },
+   {
+    "false_a_nurse_a_day": 7.306939334710427,
+    "share": 0.7377049180327869,
+    "hours_early": 19.0,
+    "right": 0.052887938127365475
+   },
+   {
+    "false_a_nurse_a_day": 7.084262783298201,
+    "share": 0.7295081967213115,
+    "hours_early": 19.0,
+    "right": 0.053690137023470356
+   },
+   {
+    "false_a_nurse_a_day": 6.861840139014153,
+    "share": 0.7213114754098361,
+    "hours_early": 18.5,
+    "right": 0.05417702026388549
+   },
+   {
+    "false_a_nurse_a_day": 6.635354980679255,
+    "share": 0.711943793911007,
+    "hours_early": 19.0,
+    "right": 0.05506942435637836
+   },
+   {
+    "false_a_nurse_a_day": 6.41928001459966,
+    "share": 0.702576112412178,
+    "hours_early": 19.0,
+    "right": 0.05583149718041603
+   },
+   {
+    "false_a_nurse_a_day": 6.1968573703156125,
+    "share": 0.6873536299765808,
+    "hours_early": 19.0,
+    "right": 0.05633530526234389
+   },
+   {
+    "false_a_nurse_a_day": 5.978243332954236,
+    "share": 0.6768149882903981,
+    "hours_early": 18.0,
+    "right": 0.057219508288620165
+   },
+   {
+    "false_a_nurse_a_day": 5.748457381953022,
+    "share": 0.6697892271662763,
+    "hours_early": 18.0,
+    "right": 0.058118733619004034
+   },
+   {
+    "false_a_nurse_a_day": 5.51029249572193,
+    "share": 0.6639344262295082,
+    "hours_early": 18.0,
+    "right": 0.05880822274264897
+   },
+   {
+    "false_a_nurse_a_day": 5.266795559799096,
+    "share": 0.6557377049180327,
+    "hours_early": 18.0,
+    "right": 0.05991389077724904
+   },
+   {
+    "false_a_nurse_a_day": 5.028630673568004,
+    "share": 0.6463700234192038,
+    "hours_early": 17.0,
+    "right": 0.06119643534319302
+   },
+   {
+    "false_a_nurse_a_day": 4.7970673726695425,
+    "share": 0.6381733021077284,
+    "hours_early": 17.0,
+    "right": 0.06284722222222222
+   },
+   {
+    "false_a_nurse_a_day": 4.559410300694807,
+    "share": 0.6229508196721312,
+    "hours_early": 17.0,
+    "right": 0.06400833984884025
+   },
+   {
+    "false_a_nurse_a_day": 4.313120386362013,
+    "share": 0.607728337236534,
+    "hours_early": 17.0,
+    "right": 0.06515876946783336
+   },
+   {
+    "false_a_nurse_a_day": 4.071400800336427,
+    "share": 0.5995316159250585,
+    "hours_early": 16.0,
+    "right": 0.06670158896455387
+   },
+   {
+    "false_a_nurse_a_day": 3.830189028567197,
+    "share": 0.5831381733021077,
+    "hours_early": 16.0,
+    "right": 0.0682520074119827
+   },
+   {
+    "false_a_nurse_a_day": 3.5719654792100317,
+    "share": 0.563231850117096,
+    "hours_early": 16.0,
+    "right": 0.07000727176571693
+   },
+   {
+    "false_a_nurse_a_day": 3.308917694417482,
+    "share": 0.5468384074941453,
+    "hours_early": 16.0,
+    "right": 0.07212531149875401
+   },
+   {
+    "false_a_nurse_a_day": 3.063643408597401,
+    "share": 0.5327868852459017,
+    "hours_early": 16.0,
+    "right": 0.07469325153374233
+   },
+   {
+    "false_a_nurse_a_day": 2.8011034380612077,
+    "share": 0.5140515222482436,
+    "hours_early": 16.0,
+    "right": 0.0765882648363606
+   },
+   {
+    "false_a_nurse_a_day": 2.544149424344933,
+    "share": 0.4859484777517564,
+    "hours_early": 16.0,
+    "right": 0.07870540639941155
+   },
+   {
+    "false_a_nurse_a_day": 2.2765313112451766,
+    "share": 0.45784543325526933,
+    "hours_early": 15.0,
+    "right": 0.08069312006562084
+   },
+   {
+    "false_a_nurse_a_day": 2.0081514767608857,
+    "share": 0.4297423887587822,
+    "hours_early": 14.0,
+    "right": 0.083758109360519
+   },
+   {
+    "false_a_nurse_a_day": 1.7514513701727892,
+    "share": 0.40398126463700235,
+    "hours_early": 14.0,
+    "right": 0.08780745834435334
+   },
+   {
+    "false_a_nurse_a_day": 1.4845949784575672,
+    "share": 0.382903981264637,
+    "hours_early": 13.0,
+    "right": 0.09362889474500077
+   },
+   {
+    "false_a_nurse_a_day": 1.2129143513069605,
+    "share": 0.3395784543325527,
+    "hours_early": 12.0,
+    "right": 0.09935897435897435
+   },
+   {
+    "false_a_nurse_a_day": 0.9361555815927912,
+    "share": 0.29508196721311475,
+    "hours_early": 11.0,
+    "right": 0.10661497455779016
+   },
+   {
+    "false_a_nurse_a_day": 0.644924105572468,
+    "share": 0.2423887587822014,
+    "hours_early": 11.0,
+    "right": 0.12141127637495676
+   },
+   {
+    "false_a_nurse_a_day": 0.3511535582703635,
+    "share": 0.17798594847775176,
+    "hours_early": 10.0,
+    "right": 0.13778054862842892
+   },
+   {
+    "false_a_nurse_a_day": 0.03300792666315781,
+    "share": 0.026932084309133488,
+    "hours_early": 8.0,
+    "right": 0.18238993710691823
+   }
+  ],
+  "logistic regression": [
+   {
+    "false_a_nurse_a_day": 9.106379152108884,
+    "share": 0.7131147540983607,
+    "hours_early": 18.0,
+    "right": 0.0410940591412224
+   },
+   {
+    "false_a_nurse_a_day": 8.894620607208317,
+    "share": 0.7037470725995316,
+    "hours_early": 18.0,
+    "right": 0.04158572952860387
+   },
+   {
+    "false_a_nurse_a_day": 8.67905345538508,
+    "share": 0.7002341920374707,
+    "hours_early": 18.0,
+    "right": 0.042038002354128134
+   },
+   {
+    "false_a_nurse_a_day": 8.475419938586214,
+    "share": 0.6908665105386417,
+    "hours_early": 19.0,
+    "right": 0.04251046985256153
+   },
+   {
+    "false_a_nurse_a_day": 8.254520737071234,
+    "share": 0.6850117096018735,
+    "hours_early": 18.0,
+    "right": 0.04278185083767629
+   },
+   {
+    "false_a_nurse_a_day": 8.033367628428078,
+    "share": 0.680327868852459,
+    "hours_early": 18.0,
+    "right": 0.04347431750158721
+   },
+   {
+    "false_a_nurse_a_day": 7.824909876193827,
+    "share": 0.6709601873536299,
+    "hours_early": 18.0,
+    "right": 0.043839781576742884
+   },
+   {
+    "false_a_nurse_a_day": 7.605280210319738,
+    "share": 0.6604215456674473,
+    "hours_early": 18.0,
+    "right": 0.044012511170688114
+   },
+   {
+    "false_a_nurse_a_day": 7.385142730189293,
+    "share": 0.6533957845433255,
+    "hours_early": 18.0,
+    "right": 0.04460649060570227
+   },
+   {
+    "false_a_nurse_a_day": 7.1571341290853265,
+    "share": 0.6463700234192038,
+    "hours_early": 18.0,
+    "right": 0.04515429694116053
+   },
+   {
+    "false_a_nurse_a_day": 6.944106048543869,
+    "share": 0.6358313817330211,
+    "hours_early": 18.0,
+    "right": 0.04567659990229604
+   },
+   {
+    "false_a_nurse_a_day": 6.714574004670833,
+    "share": 0.6194379391100703,
+    "hours_early": 18.0,
+    "right": 0.04620212075308375
+   },
+   {
+    "false_a_nurse_a_day": 6.491389639002251,
+    "share": 0.6124121779859485,
+    "hours_early": 18.0,
+    "right": 0.04679169307632079
+   },
+   {
+    "false_a_nurse_a_day": 6.269220901846381,
+    "share": 0.6042154566744731,
+    "hours_early": 18.0,
+    "right": 0.04734161586542172
+   },
+   {
+    "false_a_nurse_a_day": 6.057970171202171,
+    "share": 0.5995316159250585,
+    "hours_early": 18.0,
+    "right": 0.04822881761608425
+   },
+   {
+    "false_a_nurse_a_day": 5.830977198610917,
+    "share": 0.5971896955503513,
+    "hours_early": 18.0,
+    "right": 0.04906832298136646
+   },
+   {
+    "false_a_nurse_a_day": 5.6103319042241155,
+    "share": 0.5831381733021077,
+    "hours_early": 17.5,
+    "right": 0.04955264969029594
+   },
+   {
+    "false_a_nurse_a_day": 5.38079986035108,
+    "share": 0.572599531615925,
+    "hours_early": 17.0,
+    "right": 0.05062270405877609
+   },
+   {
+    "false_a_nurse_a_day": 5.1568537732979625,
+    "share": 0.5644028103044496,
+    "hours_early": 16.5,
+    "right": 0.05102326885337819
+   },
+   {
+    "false_a_nurse_a_day": 4.928845172193996,
+    "share": 0.5526932084309133,
+    "hours_early": 16.5,
+    "right": 0.05219471705483131
+   },
+   {
+    "false_a_nurse_a_day": 4.702867828115454,
+    "share": 0.5398126463700235,
+    "hours_early": 17.0,
+    "right": 0.053115893870456524
+   },
+   {
+    "false_a_nurse_a_day": 4.474351412755131,
+    "share": 0.5269320843091335,
+    "hours_early": 16.0,
+    "right": 0.05405550485801707
+   },
+   {
+    "false_a_nurse_a_day": 4.242026390472136,
+    "share": 0.5046838407494145,
+    "hours_early": 16.0,
+    "right": 0.05449915110356537
+   },
+   {
+    "false_a_nurse_a_day": 4.005131039881934,
+    "share": 0.4964871194379391,
+    "hours_early": 16.0,
+    "right": 0.0562402776115831
+   },
+   {
+    "false_a_nurse_a_day": 3.763411453856347,
+    "share": 0.48243559718969553,
+    "hours_early": 16.0,
+    "right": 0.05784388507500636
+   },
+   {
+    "false_a_nurse_a_day": 3.530070803060639,
+    "share": 0.46252927400468385,
+    "hours_early": 16.0,
+    "right": 0.05870006770480704
+   },
+   {
+    "false_a_nurse_a_day": 3.294444988111328,
+    "share": 0.4484777517564403,
+    "hours_early": 16.0,
+    "right": 0.060123143788482436
+   },
+   {
+    "false_a_nurse_a_day": 3.0611043373156197,
+    "share": 0.43911007025761123,
+    "hours_early": 16.0,
+    "right": 0.06178988326848249
+   },
+   {
+    "false_a_nurse_a_day": 2.8140527015982926,
+    "share": 0.42857142857142855,
+    "hours_early": 15.0,
+    "right": 0.06425194191151638
+   },
+   {
+    "false_a_nurse_a_day": 2.584520657725257,
+    "share": 0.405152224824356,
+    "hours_early": 14.0,
+    "right": 0.06546088872567021
+   },
+   {
+    "false_a_nurse_a_day": 2.344324514468739,
+    "share": 0.3840749414519906,
+    "hours_early": 14.0,
+    "right": 0.06652512384996462
+   },
+   {
+    "false_a_nurse_a_day": 2.107429163878537,
+    "share": 0.36065573770491804,
+    "hours_early": 14.0,
+    "right": 0.06898485698261357
+   },
+   {
+    "false_a_nurse_a_day": 1.8588540853921411,
+    "share": 0.3372365339578454,
+    "hours_early": 14.0,
+    "right": 0.07141045154743784
+   },
+   {
+    "false_a_nurse_a_day": 1.604946957214004,
+    "share": 0.3114754098360656,
+    "hours_early": 14.0,
+    "right": 0.07560690260310032
+   },
+   {
+    "false_a_nurse_a_day": 1.3510398290358672,
+    "share": 0.275175644028103,
+    "hours_early": 14.0,
+    "right": 0.07765643959091698
+   },
+   {
+    "false_a_nurse_a_day": 1.0849451587051795,
+    "share": 0.2388758782201405,
+    "hours_early": 14.0,
+    "right": 0.08344058344058344
+   },
+   {
+    "false_a_nurse_a_day": 0.822913002425342,
+    "share": 0.20608899297423888,
+    "hours_early": 13.0,
+    "right": 0.08986239820275203
+   },
+   {
+    "false_a_nurse_a_day": 0.5585956819919015,
+    "share": 0.15807962529274006,
+    "hours_early": 12.0,
+    "right": 0.09315746084089035
+   },
+   {
+    "false_a_nurse_a_day": 0.2914853831485013,
+    "share": 0.10655737704918032,
+    "hours_early": 11.0,
+    "right": 0.11145510835913312
+   },
+   {
+    "false_a_nurse_a_day": 0.030214948253198304,
+    "share": 0.01053864168618267,
+    "hours_early": 14.0,
+    "right": 0.10526315789473684
+   }
+  ],
+  "NEWS2, as much as the data allows": [
+   {
+    "false_a_nurse_a_day": 17.983226260344733,
+    "share": 0.9285714285714286,
+    "hours_early": 19.0,
+    "right": 0.031200842600571765
+   },
+   {
+    "false_a_nurse_a_day": 11.92398655350167,
+    "share": 0.8384074941451991,
+    "hours_early": 19.0,
+    "right": 0.03699298691711438
+   },
+   {
+    "false_a_nurse_a_day": 7.30389244917229,
+    "share": 0.6932084309133489,
+    "hours_early": 16.0,
+    "right": 0.043110904131461646
+   },
+   {
+    "false_a_nurse_a_day": 4.144272146123552,
+    "share": 0.5362997658079626,
+    "hours_early": 15.0,
+    "right": 0.0498864893183538
+   },
+   {
+    "false_a_nurse_a_day": 2.0967650644950555,
+    "share": 0.36768149882903983,
+    "hours_early": 13.0,
+    "right": 0.059667501708039174
+   },
+   {
+    "false_a_nurse_a_day": 0.9526595449243701,
+    "share": 0.2154566744730679,
+    "hours_early": 13.0,
+    "right": 0.07243510506798517
+   },
+   {
+    "false_a_nurse_a_day": 0.39939591262420954,
+    "share": 0.11826697892271663,
+    "hours_early": 11.0,
+    "right": 0.08493310063990692
+   },
+   {
+    "false_a_nurse_a_day": 0.1515825555223478,
+    "share": 0.0585480093676815,
+    "hours_early": 9.5,
+    "right": 0.09818731117824774
+   },
+   {
+    "false_a_nurse_a_day": 0.05459003255829946,
+    "share": 0.02224824355971897,
+    "hours_early": 10.0,
+    "right": 0.09282700421940929
+   },
+   {
+    "false_a_nurse_a_day": 0.022343827279676057,
+    "share": 0.01053864168618267,
+    "hours_early": 10.0,
+    "right": 0.09278350515463918
+   },
+   {
+    "false_a_nurse_a_day": 0.007617213845344111,
+    "share": 0.00351288056206089,
+    "hours_early": 3.0,
+    "right": 0.09090909090909091
+   },
+   {
+    "false_a_nurse_a_day": 0.002792978409959507,
+    "share": 0.0,
+    "hours_early": 0.0,
+    "right": 0.0
+   },
+   {
+    "false_a_nurse_a_day": 0.0005078142563562741,
+    "share": 0.0,
+    "hours_early": 0.0,
+    "right": 0.0
+   }
+  ]
+ }
+}

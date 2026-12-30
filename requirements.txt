@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy
+scikit-learn>=1.4
+matplotlib
+joblib
+pytest>=8
