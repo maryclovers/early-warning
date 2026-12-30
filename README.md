@@ -45,4 +45,4 @@ python train.py         # about 3 minutes
 python -m pytest
 ```
 
-Built by Clovers Akitoye with AI-assisted development. The data is the [PhysioNet Challenge 2019](https://physionet.org/content/challenge-2019/1.0.0/) (Reyna and colleagues), shared under the Open Database License (ODbL).
+Built by Clovers Akitoye. The data is the [PhysioNet Challenge 2019](https://physionet.org/content/challenge-2019/1.0.0/) (Reyna and colleagues), shared under the Open Database License (ODbL).
