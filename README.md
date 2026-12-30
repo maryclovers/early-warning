@@ -1,4 +1,4 @@
-# Early warning from vital signs
+# Sepsis Early Warning Model
 
 Imagine a patient on a ward with a little sensor on. It knows their heart rate, their breathing, their oxygen, their temperature and their blood pressure. They are about to get sepsis and nobody has noticed yet. Can the numbers tell the nurse before it happens, and can they do it without going off all night for nothing? The second half of that question is the one that matters, because once an alarm has cried wolf enough times everybody stops listening to it.
 
